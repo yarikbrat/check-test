@@ -25,6 +25,18 @@
       "default_value": "Application security, *reimagined* for the AI era."
     },
     {
+      "key": "field_universal_hero_v2_title_size",
+      "label": "Title Size",
+      "name": "title_size",
+      "type": "select",
+      "choices": {
+        "default": "Default (Large)",
+        "medium": "Medium (Industry)",
+        "small": "Small"
+      },
+      "default_value": "default"
+    },
+    {
       "key": "field_universal_hero_v2_subtitle",
       "label": "Subtitle",
       "name": "subtitle",
@@ -59,9 +71,21 @@
           "type": "select",
           "choices": {
             "primary": "Primary",
-            "outline": "Outline"
+            "outline": "Outline",
+            "primary_bg": "Primary w/ Background"
           },
           "default_value": "primary"
+        },
+        {
+          "key": "field_universal_hero_v2_button_size",
+          "label": "Size",
+          "name": "size",
+          "type": "select",
+          "choices": {
+            "default": "Default",
+            "small": "Small (Industry)"
+          },
+          "default_value": "default"
         },
         {
           "key": "field_universal_hero_v2_button_show_arrow",
@@ -70,6 +94,28 @@
           "type": "true_false",
           "default_value": 0,
           "ui": 1
+        }
+      ]
+    },
+    {
+      "key": "field_universal_hero_v2_trust_items",
+      "label": "Trust Bar Items",
+      "name": "trust_items",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Trust Item",
+      "sub_fields": [
+        {
+          "key": "field_universal_hero_v2_trust_icon",
+          "label": "Icon/Emoji",
+          "name": "icon",
+          "type": "text"
+        },
+        {
+          "key": "field_universal_hero_v2_trust_text",
+          "label": "Text",
+          "name": "text",
+          "type": "text"
         }
       ]
     },
@@ -88,7 +134,8 @@
       "choices": {
         "none": "None",
         "image": "Image",
-        "form": "Form"
+        "form": "Form",
+        "compliance": "Compliance Cards"
       },
       "default_value": "none"
     },
@@ -121,6 +168,60 @@
             "value": "form"
           }
         ]
+      ]
+    },
+    {
+      "key": "field_universal_hero_v2_compliance_cards",
+      "label": "Compliance Cards",
+      "name": "compliance_cards",
+      "type": "repeater",
+      "layout": "block",
+      "conditional_logic": [
+        [
+          {
+            "field": "field_universal_hero_v2_right_content_type",
+            "operator": "==",
+            "value": "compliance"
+          }
+        ]
+      ],
+      "sub_fields": [
+        {
+          "key": "field_universal_hero_v2_comp_icon",
+          "label": "Icon/Emoji",
+          "name": "icon",
+          "type": "text",
+          "wrapper": { "width": "20" }
+        },
+        {
+          "key": "field_universal_hero_v2_comp_title",
+          "label": "Title",
+          "name": "title",
+          "type": "text",
+          "wrapper": { "width": "40" }
+        },
+        {
+          "key": "field_universal_hero_v2_comp_desc",
+          "label": "Description",
+          "name": "desc",
+          "type": "textarea",
+          "rows": 2,
+          "wrapper": { "width": "100" }
+        },
+        {
+          "key": "field_universal_hero_v2_comp_color",
+          "label": "Icon Theme",
+          "name": "color",
+          "type": "select",
+          "choices": {
+            "violet": "Violet",
+            "blue": "Blue",
+            "orange": "Orange",
+            "magenta": "Magenta"
+          },
+          "default_value": "violet",
+          "wrapper": { "width": "40" }
+        }
       ]
     },
     {

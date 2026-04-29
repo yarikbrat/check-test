@@ -1,0 +1,203 @@
+/*!*****************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./resources/blocks/testimonials/main/frontend.css ***!
+  \*****************************************************************************************************************************************************************************************************/
+.testimonials {
+  position: relative;
+  padding-top: calc(var(--spacing, 0.25rem) * 12);
+  padding-bottom: 75px;
+  @media (width >= 1025px) {
+    padding-block: 193px;
+  }
+  background-color: #0e0e0e;
+  > div {
+    margin-inline: auto;
+    max-width: 1240px;
+    padding-inline: calc(var(--spacing, 0.25rem) * 5);
+  }
+  .inner-wrapper {
+    position: relative;
+    margin-inline: auto;
+    @media (width >= 768px) {
+      max-width: 75%;
+    }
+    @media (width >= 1025px) {
+      max-width: 975px;
+    }
+  }
+  .testimonials-slider {
+    overflow: hidden;
+    .swiper-slide {
+      display: flex;
+      height: auto;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border-radius: 25px;
+      background-color: #141414;
+      padding-inline: 27px;
+      padding-top: calc(var(--spacing, 0.25rem) * 8);
+      padding-bottom: 42px;
+      @media (width >= 768px) {
+        background-color: transparent;
+      }
+      @media (width >= 1025px) {
+        padding-inline: 60px;
+      }
+      @media (width >= 1025px) {
+        padding-block: calc(var(--spacing, 0.25rem) * 0);
+      }
+      > figure {
+        width: 70px;
+        @media (width >= 1025px) {
+          display: flex;
+        }
+        @media (width >= 1025px) {
+          max-height: 59px;
+        }
+        @media (width >= 1025px) {
+          width: auto;
+        }
+        @media (width >= 1025px) {
+          max-width: 245px;
+        }
+        img {
+          max-height: 100%;
+          max-width: 100%;
+          object-fit: contain;
+          object-position: center;
+        }
+      }
+      p {
+        margin-top: 30px;
+        text-align: center;
+        font-size: var(--text-sm, 0.875rem);
+        line-height: var(--tw-leading, var(--text-sm--line-height, calc(1.25 / 0.875)));
+        --tw-leading: 140%;
+        line-height: 140%;
+        color: var(--color-gray, #999);
+        font-style: italic;
+        @media (width >= 1025px) {
+          margin-top: 45px;
+        }
+        @media (width >= 1025px) {
+          font-size: 30px;
+        }
+      }
+      .author {
+        margin-top: calc(var(--spacing, 0.25rem) * 6);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        column-gap: 14px;
+        @media (width >= 1025px) {
+          margin-top: 75px;
+        }
+        img {
+          grid-row: span 2 / span 2;
+          width: calc(var(--spacing, 0.25rem) * 10);
+          @media (width >= 1025px) {
+            width: 55px;
+          }
+        }
+        .info {
+          padding-top: calc(var(--spacing, 0.25rem) * 2);
+        }
+        p {
+          margin-top: calc(var(--spacing, 0.25rem) * 0);
+          text-align: center;
+          font-size: var(--text-sm, 0.875rem);
+          line-height: var(--tw-leading, var(--text-sm--line-height, calc(1.25 / 0.875)));
+          --tw-leading: 150%;
+          line-height: 150%;
+          --tw-font-weight: var(--font-weight-medium, 500);
+          font-weight: var(--font-weight-medium, 500);
+          --tw-tracking: -0.28px;
+          letter-spacing: -0.28px;
+          color: var(--color-white, #e5e5e5);
+          @media (width >= 1025px) {
+            font-size: var(--text-base, 1rem);
+            line-height: var(--tw-leading, var(--text-base--line-height, calc(1.5 / 1)));
+          }
+          @media (width >= 1025px) {
+            --tw-tracking: -0.32px;
+            letter-spacing: -0.32px;
+          }
+          &:last-child {
+            --tw-font-weight: var(--font-weight-normal, 400);
+            font-weight: var(--font-weight-normal, 400);
+            font-style: italic;
+          }
+        }
+      }
+    }
+  }
+  .testimonials-slider-nav {
+    margin-top: calc(var(--spacing, 0.25rem) * 2);
+    display: flex;
+    justify-content: center;
+    gap: calc(var(--spacing, 0.25rem) * 5);
+    @media (width >= 768px) {
+      position: absolute;
+    }
+    @media (width >= 768px) {
+      top: 40%;
+    }
+    @media (width >= 768px) {
+      left: -60px;
+    }
+    @media (width >= 768px) {
+      margin-top: calc(var(--spacing, 0.25rem) * 0);
+    }
+    @media (width >= 768px) {
+      width: calc(100% + 120px);
+    }
+    @media (width >= 768px) {
+      --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    @media (width >= 768px) {
+      justify-content: space-between;
+    }
+    svg {
+      width: 36px;
+      transition-property: all;
+      transition-timing-function: var(--tw-ease, var(--default-transition-timing-function, cubic-bezier(0.4, 0, 0.2, 1)));
+      transition-duration: var(--tw-duration, var(--default-transition-duration, 150ms));
+      --tw-duration: 300ms;
+      transition-duration: 300ms;
+      @media (width >= 1025px) {
+        width: 41px;
+      }
+      &:hover {
+        filter: grayscale(1) brightness(2);
+      }
+    }
+    .swiper-button-disabled {
+      svg {
+        filter: grayscale(1);
+        &:hover {
+          filter: grayscale(1) brightness(1);
+        }
+      }
+    }
+    .testimonials-slider-button-prev {
+      --tw-scale-x: -1;
+      scale: var(--tw-scale-x) var(--tw-scale-y);
+    }
+  }
+}
+*, ::before, ::after, ::backdrop {
+  --tw-leading: initial;
+  --tw-font-weight: initial;
+  --tw-tracking: initial;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-translate-z: 0;
+  --tw-duration: initial;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-scale-z: 1;
+}
+
+
+/*# sourceMappingURL=frontend.css.map*/

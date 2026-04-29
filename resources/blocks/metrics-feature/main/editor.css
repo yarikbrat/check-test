@@ -1,0 +1,5 @@
+@import './metrics-feature.css';
+
+.metrics-feature .top-features .wp-block-baseline-metrics-feature-item:not(:last-child) {
+	margin-bottom: 30px;
+}

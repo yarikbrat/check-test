@@ -1,0 +1,9 @@
+@reference "#tailwind";
+
+.wp-admin {
+	&.term-php {
+		h2 {
+			@apply hidden;
+		}
+	}
+}

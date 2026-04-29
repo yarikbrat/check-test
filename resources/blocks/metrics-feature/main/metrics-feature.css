@@ -1,0 +1,50 @@
+@reference '#tailwind';
+
+.metrics-feature {
+	@apply bg-black relative;
+
+	> div {
+		@apply max-w-[1231px] px-5 mx-auto;
+	}
+	.inner-wrapper {
+		.top-part {
+			@apply desktop:flex justify-between flex-wrap gap-10;
+			> div:first-child {
+				@apply desktop:w-[491px];
+			}
+			.top-features {
+				@apply mt-[47px] desktop:mt-3 desktop:w-[478px];
+				.feature {
+					@apply flex flex-col desktop:flex-row gap-5 desktop:gap-[26px];
+					&:not(:last-child) {
+						@apply mb-[44px] desktop:mb-[68px];
+					}
+					figure {
+						@apply w-[84px] desktop:w-[101px];
+					}
+					div {
+						@apply flex-1;
+					}
+					h3 {
+						@apply mb-[8px] desktop:mb-[10px];
+					}
+					p {
+						@apply text-[16px] leading-[140%];
+					}
+				}
+			}
+		}
+		h2 {
+			@apply mb-4 text-white text-[28px] tracking-[-0.56px] leading-[130%] font-medium desktop:text-[40px] desktop:tracking-[-0.8px] desktop:leading-[120%];
+			+ p {
+				@apply tablet:mx-auto desktop:max-w-[736px] mb-4;
+			}
+		}
+		p:has(.btn-primary) {
+			@apply text-center;
+		}
+		> figure {
+			@apply w-full tablet:w-[83%] mx-auto mt-[59px] desktop:mt-[57px];
+		}
+	}
+}

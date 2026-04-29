@@ -1,0 +1,18 @@
+{
+    "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+    "acf": {
+        "renderTemplate": "render.php",
+        "blockVersion": 3
+    },
+    "apiVersion": 3,
+    "category": "sections",
+    "parent": ["baseline/testimonials"],
+    "icon": "editor-code",
+    "name": "baseline/testimonials-slide",
+    "supports": {
+        "align": false,
+        "className": true
+    },
+    "title": "Testimonials Slide",
+    "version": "0.1.0"
+}

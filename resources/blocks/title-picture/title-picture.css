@@ -1,0 +1,23 @@
+@reference '#tailwind';
+
+.title-picture {
+	@apply bg-black;
+	> div {
+		@apply max-w-[1066px] px-5 mx-auto;
+	}
+	.inner-wrapper {
+		@apply tablet:text-center;
+		h2 {
+			@apply mb-4;
+		}
+		p {
+			@apply tablet:mx-auto max-w-[569px];
+		}
+		figure {
+			@apply w-full desktop:h-[310px] mt-10 desktop:mt-[79px];
+			img {
+				@apply w-full h-full object-contain object-center;
+			}
+		}
+	}
+}

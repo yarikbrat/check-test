@@ -1,0 +1,20 @@
+@reference '#tailwind';
+
+.logo-strip {
+	@apply py-5 desktop:py-9 bg-black1;
+	> div {
+		@apply px-[25px] max-w-[1589px] mx-auto;
+	}
+	.inner-wrapper {
+		.logo-wrapper {
+			@apply items-center tablet:gap-0 tablet:justify-between;
+			.logo {
+				@apply flex tablet:max-w-[159px] tablet:max-h-[50px] w-fit h-fit;
+
+				img {
+					@apply w-full h-full object-contain object-center;
+				}
+			}
+		}
+	}
+}

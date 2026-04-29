@@ -1,0 +1,1 @@
+{"version":3,"file":"admin.css","mappings":";;;AAEA;EACC;IACC;MACQ,aAAM;IACb;EACD;AACD","sources":["webpack:///./resources/admin/styles/index.css"],"sourcesContent":["@reference \"#tailwind\";\n\n.wp-admin {\n\t&.term-php {\n\t\th2 {\n\t\t\t@apply hidden;\n\t\t}\n\t}\n}\n"],"names":[],"sourceRoot":""}

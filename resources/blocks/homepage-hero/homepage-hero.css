@@ -1,0 +1,29 @@
+@reference '#tailwind';
+
+.homepage-hero {
+	@apply bg-black relative;
+	.video-background {
+		@apply absolute h-[336px] w-full tablet:h-full bottom-0;
+		video {
+			@apply w-full max-w-none h-full object-cover hidden tablet:block;
+		}
+		img {
+			@apply tablet:hidden w-full h-full object-cover object-center;
+		}
+	}
+	.inner-wrapper {
+		@apply w-full px-5 max-w-[1240px] mx-auto overflow-hidden relative;
+		.inner-content {
+			@apply w-full mx-auto desktop:mx-0 max-w-[595px] text-center desktop:text-left;
+			h1 {
+				@apply mb-[28px] desktop:mb-[25px] leading-none;
+			}
+			p {
+				@apply mb-[28px] desktop:mb-[50px];
+			}
+			p:has(a) {
+				@apply mb-0;
+			}
+		}
+	}
+}

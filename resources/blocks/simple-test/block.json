@@ -1,0 +1,18 @@
+{
+  "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+  "acf": {
+    "renderTemplate": "render.php",
+    "blockVersion": 3
+  },
+  "apiVersion": 3,
+  "category": "sections",
+  "viewScript": "file:./frontend.js",
+  "viewStyle": "file:./frontend.css",
+  "editorScript": "file:./editor.js",
+  "editorStyle": "file:./editor.css",
+  "icon": "admin-tools",
+  "name": "baseline/simple-test",
+  "title": "Simple Test Block",
+  "description": "A simple block to test styling and registration",
+  "version": "1.0.0"
+}

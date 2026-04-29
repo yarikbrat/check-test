@@ -1,0 +1,20 @@
+{
+    "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+    "acf": {
+        "renderTemplate": "render.php",
+        "blockVersion": 3
+    },
+    "apiVersion": 3,
+    "category": "sections",
+    "viewScript": "file:./frontend.js",
+    "viewStyle": "file:./frontend.css",
+    "script": "file:./editor.js",
+    "style": "file:./editor.css",
+    "icon": "editor-code",
+    "name": "baseline/testimonials",
+    "supports": {
+        "align": false
+    },
+    "title": "Testimonials",
+    "version": "0.1.0"
+}

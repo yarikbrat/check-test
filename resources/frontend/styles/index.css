@@ -1,0 +1,41 @@
+@import '../../shared/styles/global.css';
+@import './header.css';
+@import './footer.css';
+
+/* ── BRAND VARIABLES ── */
+:root {
+  --violet: #6B34FD;
+  --violet-light: #8B5CF6;
+  --violet-dim: rgba(107,52,253,0.15);
+  --magenta: #A822BF;
+  --orange: #F25929;
+  --blue: #006BD5;
+  --teal: #14B8A6;
+  --midnight: #140921;
+  --midnight-90: #1c0f2e;
+  --white: #FCF9FE;
+  --white-78: rgba(252,249,254,0.78);
+  --white-60: rgba(252,249,254,0.6);
+  --white-30: rgba(252,249,254,0.3);
+  --white-12: rgba(252,249,254,0.12);
+  --white-06: rgba(252,249,254,0.06);
+  
+  --font: 'DM Sans', 'Aptos', Helvetica, Arial, sans-serif;
+}
+
+/* ── BASE STYLES ── */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--midnight);
+  color: var(--white);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+  min-height: 50vh; /* Чтобы футер не прыгал вверх */
+}
+
+@reference "#tailwind";

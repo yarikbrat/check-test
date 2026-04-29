@@ -1,0 +1,49 @@
+{
+  "key": "group_text_slider",
+  "title": "Block : Text Slider",
+  "fields": [
+    {
+      "key": "field_text_slider_number_of_slides",
+      "label": "Number of Slides (Desktop)",
+      "name": "number_of_slides",
+      "aria-label": "",
+      "type": "number",
+      "instructions": "How many slides to show per row on desktop. Default: 4.",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "default_value": 4,
+      "min": 1,
+      "max": 6,
+      "placeholder": "4",
+      "step": 1,
+      "prepend": "",
+      "append": "",
+      "allow_in_bindings": 0
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "block",
+        "operator": "==",
+        "value": "baseline\/text-slider"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0,
+  "display_title": "",
+  "modified": 1745233200
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+  "acf": {
+    "renderTemplate": "render.php",
+    "blockVersion": 3
+  },
+  "apiVersion": 3,
+  "category": "sections",
+  "parent": [
+    "baseline/metrics-cards"
+  ],
+  "icon": "editor-code",
+  "name": "baseline/metrics-card-item",
+  "supports": {
+    "align": false
+  },
+  "title": "Metrics Card",
+  "version": "0.1.0"
+}

@@ -1,0 +1,17 @@
+@reference '#tailwind';
+
+.text-slider-wrapper {
+    @apply overflow-hidden;
+}
+
+.text-slider {
+    @apply overflow-hidden;
+}
+
+.text-slider__slide {
+    @apply h-auto flex flex-col items-center text-center;
+}
+
+.text-slider .swiper-pagination {
+    @apply flex justify-center gap-2 mt-6 relative;
+}

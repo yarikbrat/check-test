@@ -1,0 +1,54 @@
+{
+  "scripts": {
+    "start": "npm run build && npm run watch",
+    "dev": "npm run start",
+    "build": "npm run build:editor && npm run build:editor-iframe && npm run build:third-party && npm run build:frontend && npm run build:blocks && npm run build:admin",
+    "build:editor": "wp-scripts build resources/editor/editor.js",
+    "build:editor-iframe": "wp-scripts build resources/editor-iframe/editor-iframe.js",
+    "build:third-party": "wp-scripts build resources/third-party/third-party.js",
+    "build:frontend": "wp-scripts build resources/frontend/frontend.js",
+    "build:blocks": "wp-scripts build --webpack-src-dir=resources/blocks --webpack-copy-php",
+    "build:admin": "wp-scripts build resources/admin/admin.js",
+    "watch": "npm-run-all --parallel watch:editor watch:editor-iframe watch:third-party watch:frontend watch:blocks watch:admin",
+    "watch:editor": "wp-scripts start resources/editor/editor.js",
+    "watch:editor-iframe": "wp-scripts start resources/editor-iframe/editor-iframe.js",
+    "watch:third-party": "wp-scripts start resources/third-party/third-party.js",
+    "watch:frontend": "wp-scripts start resources/frontend/frontend.js",
+    "watch:blocks": "wp-scripts start --webpack-src-dir=resources/blocks --webpack-copy-php",
+    "watch:admin": "wp-scripts start resources/admin/admin.js",
+    "phpcs:check": "vendor/bin/phpcs --ignore=vendor,fields-data,node_modules,dist .",
+    "phpcs:fix": "vendor/bin/phpcbf --ignore=vendor,fields-data,node_modules,dist .",
+    "phpcs:fix-auto": "vendor/bin/phpcbf --ignore=vendor,fields-data,node_modules,dist . || true",
+    "prettier:check": "prettier . --check",
+    "prettier:fix": "prettier . --write --list-different"
+  },
+  "imports": {
+    "#tailwind": "./resources/shared/styles/tailwind.css"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^31.3.0",
+    "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.2.8",
+    "@tailwindcss/postcss": "^4.1.17",
+    "@wordpress/block-editor": "^15.8.0",
+    "@wordpress/blocks": "^15.8.0",
+    "@wordpress/components": "^30.8.0",
+    "@wordpress/compose": "^7.35.0",
+    "@wordpress/data": "^10.35.0",
+    "@wordpress/dom-ready": "^4.35.0",
+    "@wordpress/element": "^6.35.0",
+    "@wordpress/hooks": "^4.35.0",
+    "@wordpress/notices": "^5.35.0",
+    "@wordpress/plugins": "^7.35.0",
+    "@wordpress/rich-text": "^7.35.0",
+    "copy-webpack-plugin": "^13.0.1",
+    "npm-run-all": "^4.1.5",
+    "postcss": "^8.5.6",
+    "prismjs": "^1.30.0",
+    "sharp": "^0.34.5",
+    "swiper": "^12.0.3",
+    "tailwindcss": "^4.1.17"
+  }
+}

@@ -1,0 +1,45 @@
+@reference '#tailwind';
+
+.hero-banner {
+	@apply relative flex items-center justify-center min-h-[480px] bg-blue-600 overflow-hidden;
+
+	&__bg {
+		@apply absolute inset-0;
+
+		img {
+			@apply w-full h-full object-cover object-center;
+		}
+
+		&-mobile {
+			@apply block tablet:hidden;
+		}
+
+		&-desktop {
+			@apply hidden tablet:block;
+
+			&.hidden-on-mobile {
+				@apply hidden tablet:block;
+			}
+		}
+	}
+
+	&__inner {
+		@apply relative z-10 text-center text-white px-5 max-w-[760px] mx-auto py-20;
+	}
+
+	&__title {
+		@apply text-4xl tablet:text-5xl font-bold mb-4 leading-tight;
+	}
+
+	&__subtitle {
+		@apply text-lg tablet:text-xl opacity-90;
+	}
+
+	&.has-image {
+		@apply bg-black;
+
+		&::after {
+			@apply content-[''] absolute inset-0 bg-black/40;
+		}
+	}
+}

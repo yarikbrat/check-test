@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "dimensions": {
+      "defaultAspectRatios": false
+    },
+    "typography": {
+      "dropCap": false
+    },
+    "color": {
+      "custom": true,
+      "customDuotone": true,
+      "customGradient": true,
+      "defaultDuotone": false,
+      "defaultGradients": false,
+      "defaultPalette": false,
+      "duotone": [],
+      "gradients": [],
+      "palette": [
+        {
+          "slug": "black",
+          "color": "#3c3c3c",
+          "name": "Black"
+        },
+        {
+          "slug": "white",
+          "color": "#fff",
+          "name": "White"
+        }
+      ]
+    }
+  },
+  "styles": {},
+  "templateParts": [],
+  "patterns": []
+}

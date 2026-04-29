@@ -1,0 +1,129 @@
+/*!******************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./resources/blocks/metrics-feature/main/editor.css ***!
+  \******************************************************************************************************************************************************************************************************/
+.metrics-feature {
+  position: relative;
+  background-color: var(--color-black, #0e0e0e);
+  > div {
+    margin-inline: auto;
+    max-width: 1231px;
+    padding-inline: calc(var(--spacing, 0.25rem) * 5);
+  }
+  .inner-wrapper {
+    .top-part {
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: calc(var(--spacing, 0.25rem) * 10);
+      @media (width >= 1025px) {
+        display: flex;
+      }
+      > div:first-child {
+        @media (width >= 1025px) {
+          width: 491px;
+        }
+      }
+      .top-features {
+        margin-top: 47px;
+        @media (width >= 1025px) {
+          margin-top: calc(var(--spacing, 0.25rem) * 3);
+        }
+        @media (width >= 1025px) {
+          width: 478px;
+        }
+        .feature {
+          display: flex;
+          flex-direction: column;
+          gap: calc(var(--spacing, 0.25rem) * 5);
+          @media (width >= 1025px) {
+            flex-direction: row;
+          }
+          @media (width >= 1025px) {
+            gap: 26px;
+          }
+          &:not(:last-child) {
+            margin-bottom: 44px;
+            @media (width >= 1025px) {
+              margin-bottom: 68px;
+            }
+          }
+          figure {
+            width: 84px;
+            @media (width >= 1025px) {
+              width: 101px;
+            }
+          }
+          div {
+            flex: 1;
+          }
+          h3 {
+            margin-bottom: 8px;
+            @media (width >= 1025px) {
+              margin-bottom: 10px;
+            }
+          }
+          p {
+            font-size: 16px;
+            --tw-leading: 140%;
+            line-height: 140%;
+          }
+        }
+      }
+    }
+    h2 {
+      margin-bottom: calc(var(--spacing, 0.25rem) * 4);
+      font-size: 28px;
+      --tw-leading: 130%;
+      line-height: 130%;
+      --tw-font-weight: var(--font-weight-medium, 500);
+      font-weight: var(--font-weight-medium, 500);
+      --tw-tracking: -0.56px;
+      letter-spacing: -0.56px;
+      color: var(--color-white, #e5e5e5);
+      @media (width >= 1025px) {
+        font-size: 40px;
+      }
+      @media (width >= 1025px) {
+        --tw-leading: 120%;
+        line-height: 120%;
+      }
+      @media (width >= 1025px) {
+        --tw-tracking: -0.8px;
+        letter-spacing: -0.8px;
+      }
+      + p {
+        margin-bottom: calc(var(--spacing, 0.25rem) * 4);
+        @media (width >= 768px) {
+          margin-inline: auto;
+        }
+        @media (width >= 1025px) {
+          max-width: 736px;
+        }
+      }
+    }
+    p:has(.btn-primary) {
+      text-align: center;
+    }
+    > figure {
+      margin-inline: auto;
+      margin-top: 59px;
+      width: 100%;
+      @media (width >= 768px) {
+        width: 83%;
+      }
+      @media (width >= 1025px) {
+        margin-top: 57px;
+      }
+    }
+  }
+}
+.metrics-feature .top-features .wp-block-baseline-metrics-feature-item:not(:last-child) {
+  margin-bottom: 30px;
+}
+*, ::before, ::after, ::backdrop {
+  --tw-leading: initial;
+  --tw-font-weight: initial;
+  --tw-tracking: initial;
+}
+
+
+/*# sourceMappingURL=editor.css.map*/

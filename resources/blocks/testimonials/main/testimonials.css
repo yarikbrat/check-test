@@ -1,0 +1,66 @@
+/* testimonials styles placeholder */
+@reference '#tailwind';
+
+.testimonials {
+    @apply pt-12 pb-[75px] desktop:py-[193px] relative;
+
+    background-color: #0e0e0e;
+
+    > div {
+        @apply max-w-[1240px] mx-auto px-5;
+    }
+
+    .inner-wrapper {
+        @apply tablet:max-w-[75%] desktop:max-w-[975px] mx-auto relative;
+    }
+    .testimonials-slider {
+        @apply overflow-hidden;
+        .swiper-slide {
+            @apply bg-[#141414] pt-8 px-[27px] pb-[42px] tablet:bg-transparent desktop:py-0 rounded-[25px] flex justify-center flex-col items-center desktop:px-[60px] h-auto;
+            > figure {
+                @apply w-[70px] desktop:w-auto desktop:flex desktop:max-w-[245px] desktop:max-h-[59px];
+                img {
+                    @apply max-w-full max-h-full object-contain object-center;
+                }
+            }
+            p {
+                @apply text-sm leading-[140%] italic text-gray desktop:text-[30px] mt-[30px] desktop:mt-[45px] text-center;
+            }
+            .author {
+                @apply flex flex-col gap-x-[14px] mt-6 desktop:mt-[75px] items-center;
+                img {
+                    @apply row-span-2 w-10 desktop:w-[55px];
+                }
+                .info {
+                    @apply pt-2;
+                }
+                p {
+                    @apply text-sm leading-[150%] font-medium text-white desktop:text-base tracking-[-0.28px] desktop:tracking-[-0.32px] mt-0 text-center;
+                    &:last-child {
+                        @apply italic font-normal;
+                    }
+                }
+            }
+        }
+    }
+    .testimonials-slider-nav {
+        @apply mt-2 tablet:mt-0 tablet:absolute tablet:top-[40%] tablet:-translate-y-1/2 tablet:w-[calc(100%_+_120px)] flex gap-5 justify-center tablet:justify-between tablet:left-[-60px];
+        svg {
+            @apply w-[36px] desktop:w-[41px] transition-all duration-300;
+            &:hover {
+                filter: grayscale(1) brightness(2);
+            }
+        }
+        .swiper-button-disabled {
+            svg {
+                filter: grayscale(1);
+                &:hover {
+                    filter: grayscale(1) brightness(1);
+                }
+            }
+        }
+        .testimonials-slider-button-prev {
+            @apply scale-x-[-1];
+        }
+    }
+}

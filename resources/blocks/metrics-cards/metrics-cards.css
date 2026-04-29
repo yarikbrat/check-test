@@ -1,0 +1,15 @@
+@reference '#tailwind';
+
+.metrics-cards {
+	@apply flex flex-col tablet:flex-row flex-wrap gap-8 desktop:gap-[70px] justify-center text-center mx-auto;
+	.metric {
+		@apply w-full desktop:max-w-[238px];
+
+		h5 {
+			@apply text-primary font-poppins text-lg leading-[120%] tracking-[-0.36px] mb-2 tablet:text-[40px] tablet:tracking-[-0.8px] font-medium;
+		}
+		p {
+			@apply text-gray text-base leading-[140%];
+		}
+	}
+}

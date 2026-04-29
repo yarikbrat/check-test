@@ -1,0 +1,46 @@
+/*!********************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./resources/blocks/logo-strip/editor.css ***!
+  \********************************************************************************************************************************************************************************************/
+.logo-strip {
+  background-color: var(--color-black1, #1d1d1d);
+  padding-block: calc(var(--spacing, 0.25rem) * 5);
+  @media (width >= 1025px) {
+    padding-block: calc(var(--spacing, 0.25rem) * 9);
+  }
+  > div {
+    margin-inline: auto;
+    max-width: 1589px;
+    padding-inline: 25px;
+  }
+  .inner-wrapper {
+    .logo-wrapper {
+      align-items: center;
+      @media (width >= 768px) {
+        justify-content: space-between;
+      }
+      @media (width >= 768px) {
+        gap: calc(var(--spacing, 0.25rem) * 0);
+      }
+      .logo {
+        display: flex;
+        height: fit-content;
+        width: fit-content;
+        @media (width >= 768px) {
+          max-height: 50px;
+        }
+        @media (width >= 768px) {
+          max-width: 159px;
+        }
+        img {
+          height: 100%;
+          width: 100%;
+          object-fit: contain;
+          object-position: center;
+        }
+      }
+    }
+  }
+}
+
+
+/*# sourceMappingURL=editor.css.map*/

@@ -1,0 +1,79 @@
+/**
+* Main styles for Gutenberg editor
+*/
+
+html {
+	&.block-editor-iframe__html {
+		:where(body .is-layout-flow) > * {
+			margin-block-start: 0 !important;
+		}
+
+		.edit-post-visual-editor__post-title-wrapper {
+			margin-top: 0 !important;
+			margin-bottom: 0 !important;
+			text-align: center !important;
+			background: #e3e3e3;
+
+			h1 {
+				color: #000;
+				font-weight: 400;
+				font-size: 20px;
+				padding: 10px 0;
+				margin: 0;
+				letter-spacing: 0 !important;
+			}
+		}
+
+		a:where(:not(.wp-element-button)) {
+			text-decoration: none;
+		}
+
+		ol,
+		ul {
+			div {
+				@apply inline;
+			}
+		}
+	}
+}
+
+.block-editor-url-popover__additional-controls {
+	@apply hidden;
+}
+
+.components-dropdown-menu {
+	&.block-editor-block-switcher {
+		@apply hidden;
+	}
+}
+
+.block-editor-block-inspector {
+	.block-editor-block-card {
+		span {
+			&.block-editor-block-icon {
+				@apply hidden;
+			}
+		}
+	}
+}
+
+.editor-sidebar__panel {
+	.acf-postbox {
+		.postbox-header {
+			@apply hidden;
+		}
+	}
+
+	#side-sortables {
+		@apply flex flex-col;
+
+		#icl_div {
+			@apply order-last;
+		}
+	}
+
+	.editor-post-panel__row:has(button[aria-label='Change discussion options']),
+	.editor-post-panel__row:has(button[aria-label='Template options']) {
+		@apply hidden;
+	}
+}

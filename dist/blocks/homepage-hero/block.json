@@ -1,0 +1,20 @@
+{
+  "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+  "acf": {
+    "renderTemplate": "render.php",
+    "blockVersion": 3
+  },
+  "apiVersion": 3,
+  "category": "sections",
+  "viewScript": "file:./frontend.js",
+  "viewStyle": "file:./frontend.css",
+  "editorScript": "file:./editor.js",
+  "editorStyle": "file:./editor.css",
+  "icon": "format-image",
+  "name": "baseline/homepage-hero",
+  "supports": {
+    "align": false
+  },
+  "title": "Hero (homepage)",
+  "version": "0.1.0"
+}

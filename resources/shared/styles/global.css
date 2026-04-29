@@ -1,0 +1,218 @@
+@import './tailwind.css';
+
+html {
+	@apply scroll-smooth;
+}
+
+body {
+	@apply font-work;
+}
+
+main {
+	@apply overflow-hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	@apply font-poppins text-white;
+}
+
+h1 {
+	@apply text-[60px] tracking-[-1.2px] leading-[120%] font-medium desktop:text-[70px] desktop:tracking-[-1.4px];
+}
+
+h2 {
+	@apply text-[28px] tracking-[-0.56px] leading-[130%] font-medium desktop:text-[40px] desktop:tracking-[-0.8px] desktop:leading-[120%];
+}
+
+h3 {
+	@apply text-lg tracking-[-0.36px] leading-[120%] font-medium desktop:text-[20px] desktop:tracking-[-0.4px];
+}
+
+h4 {
+	@apply text-sm tracking-[-0.28px] leading-[150%] font-medium desktop:text-[16px] desktop:tracking-[-0.32px];
+}
+
+h5 {
+	@apply text-sm tracking-[-0.28px] leading-[120%] font-normal desktop:text-[16px] desktop:tracking-[-0.32px] desktop:leading-[150%];
+}
+
+p {
+	@apply text-gray text-[16px] leading-[140%] desktop:text-[18px];
+}
+
+.btn-primary {
+	@apply bg-primary py-4 px-[35px] text-white font-poppins text-sm leading-[120%] font-medium hover:bg-gold hover:text-black desktop:py-5 desktop:text-[17px] disabled:bg-black1 disabled:text-gray rounded-full inline-flex transition-all duration-300;
+}
+
+.btn-outline {
+	display: inline-flex;
+	border-radius: 9999px;
+	border: 1px solid #0e0e0e;
+	padding-top: 7px;
+	padding-bottom: 7px;
+	padding-left: 15.26px;
+	padding-right: 15.26px;
+	font-family: var(--font-poppins), Arial, sans-serif;
+	font-size: 0.875rem;
+	line-height: 1.25rem;
+	font-weight: 500;
+	line-height: 120%;
+	color: #0e0e0e;
+	transition-property: all;
+	transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+	transition-duration: 300ms;
+}
+
+.btn-outline:hover {
+	border: 1px solid #545454;
+	color: #545454;
+	text-decoration: none;
+}
+
+.default .btn-outline {
+	border: 1px solid #999;
+	color: #999;
+}
+
+.default .btn-outline:hover {
+	border: 1px solid #e6e6e6;
+	color: #e6e6e6;
+	text-decoration: none;
+}
+
+@media (min-width: 1025px) {
+	.btn-outline {
+		font-size: 12px;
+	}
+}
+
+.arrow-link {
+	@apply relative text-[14px] leading-[120%] font-poppins text-primary desktop:text-[17px] font-medium hover:text-white transition-all duration-300;
+
+	&:after {
+		content: '';
+		background: url('@images/chevron-right-blue.svg') no-repeat center/contain;
+		@apply w-3 h-3 absolute right-[-18px] top-1/2 -translate-y-1/2 transition-all duration-300;
+	}
+
+	&:hover {
+		&:after {
+			filter: grayscale(1) brightness(2);
+		}
+	}
+}
+
+.landing {
+	.btn-primary {
+		@apply text-blankWhite;
+
+		&:hover {
+			@apply text-blankWhite bg-[#126DFF];
+		}
+	}
+}
+
+@media (max-width: 768px) {
+	.wp-block-spacer {
+		height: var(--spacer-mobile-height) !important;
+	}
+
+	.hide-on-mobile {
+		display: none !important;
+	}
+}
+
+/* ─── Mobile Attributes ─────────────────────────────────────────────────────── */
+@media only screen and (max-width: 780px) {
+	/* Container widths */
+	.is-layout-constrained.has-bsl-mobile-width > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+		max-width: var(--bsl-mobile-content-width, var(--wp--style--global--content-size)) !important;
+	}
+
+	.is-layout-constrained.has-bsl-mobile-width > .alignwide {
+		max-width: var(--bsl-mobile-wide-width, var(--wp--style--global--wide-size)) !important;
+	}
+
+	/* Column widths */
+	.wp-block-column.has-bsl-mobile-width {
+		flex-grow: 0 !important;
+		flex-basis: var(--bsl-mobile-content-width, 100%) !important;
+		width: min(100%, var(--bsl-mobile-content-width, 100%));
+		max-width: var(--bsl-mobile-content-width, 100%) !important;
+	}
+
+	/* Simple block widths */
+	:not(.is-layout-constrained):not(.wp-block-column).has-bsl-mobile-width {
+		max-width: var(--bsl-mobile-content-width, 100%) !important;
+		width: 100%;
+		margin-left: auto !important;
+		margin-right: auto !important;
+	}
+
+	/* Direct alignments */
+	.has-bsl-mobile-align-left {
+		margin-left: 0 !important;
+		margin-right: auto !important;
+		text-align: left !important;
+		justify-content: flex-start !important;
+	}
+
+	.has-bsl-mobile-align-center {
+		margin-left: auto !important;
+		margin-right: auto !important;
+		text-align: center !important;
+		justify-content: center !important;
+	}
+
+	.has-bsl-mobile-align-right {
+		margin-left: auto !important;
+		margin-right: 0 !important;
+		text-align: right !important;
+		justify-content: flex-end !important;
+	}
+
+	/* Container children alignments */
+	.is-layout-constrained.has-bsl-mobile-align-left > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+		margin-left: 0 !important;
+		margin-right: auto !important;
+	}
+
+	.is-layout-constrained.has-bsl-mobile-align-center > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+		margin-left: auto !important;
+		margin-right: auto !important;
+	}
+
+	.is-layout-constrained.has-bsl-mobile-align-right > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+		margin-left: auto !important;
+		margin-right: 0 !important;
+	}
+
+	/* Hide on mobile */
+	.bsl-hide-on-mobile {
+		display: none !important;
+	}
+
+	/* Custom mobile font size */
+	.has-bsl-mobile-font-size,
+	.has-bsl-mobile-font-size * {
+		font-size: var(--bsl-mobile-font-size) !important;
+		line-height: inherit;
+	}
+
+	/* Custom mobile padding */
+	.has-bsl-mobile-pad-top    { padding-top: var(--bsl-mobile-padding-top) !important; }
+	.has-bsl-mobile-pad-right  { padding-right: var(--bsl-mobile-padding-right) !important; }
+	.has-bsl-mobile-pad-bottom { padding-bottom: var(--bsl-mobile-padding-bottom) !important; }
+	.has-bsl-mobile-pad-left   { padding-left: var(--bsl-mobile-padding-left) !important; }
+
+	/* Custom mobile margin (placed after alignment rules so explicit values override alignment-implied margins) */
+	.has-bsl-mobile-mar-top    { margin-top: var(--bsl-mobile-margin-top) !important; }
+	.has-bsl-mobile-mar-right  { margin-right: var(--bsl-mobile-margin-right) !important; }
+	.has-bsl-mobile-mar-bottom { margin-bottom: var(--bsl-mobile-margin-bottom) !important; }
+	.has-bsl-mobile-mar-left   { margin-left: var(--bsl-mobile-margin-left) !important; }
+}

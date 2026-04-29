@@ -1,0 +1,12 @@
+.simple-test-block {
+    background: #ff0000; /* Ярко-красный фон */
+    color: #ffffff;
+    padding: 100px;
+    text-align: center;
+    border: 10px solid #00ff00; /* Зеленая рамка */
+}
+
+.simple-test-block h2 {
+    font-size: 50px;
+    color: gold !important;
+}

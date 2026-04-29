@@ -1,0 +1,17 @@
+{
+    "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+    "acf": {
+        "renderTemplate": "render.php",
+        "blockVersion": 3
+    },
+    "apiVersion": 3,
+    "category": "widgets",
+    "parent": ["baseline/testimonial-slide-author"],
+    "icon": "format-image",
+    "name": "baseline/testimonial-slide-author-icon",
+    "supports": {
+        "align": false
+    },
+    "title": "Testimonial Slide Author Icon",
+    "version": "0.1.0"
+}

@@ -1,0 +1,59 @@
+/*!*************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[2].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[2].use[2]!./resources/blocks/metrics-cards/frontend.css ***!
+  \*************************************************************************************************************************************************************************************************/
+.metrics-cards {
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(var(--spacing, 0.25rem) * 8);
+  text-align: center;
+  @media (width >= 768px) {
+    flex-direction: row;
+  }
+  @media (width >= 1025px) {
+    gap: 70px;
+  }
+  .metric {
+    width: 100%;
+    @media (width >= 1025px) {
+      max-width: 238px;
+    }
+    h5 {
+      margin-bottom: calc(var(--spacing, 0.25rem) * 2);
+      font-family: var(--font-poppins, 'Poppins', 'Arial', sans-serif);
+      font-size: var(--text-lg, 1.125rem);
+      line-height: var(--tw-leading, var(--text-lg--line-height, calc(1.75 / 1.125)));
+      --tw-leading: 120%;
+      line-height: 120%;
+      --tw-font-weight: var(--font-weight-medium, 500);
+      font-weight: var(--font-weight-medium, 500);
+      --tw-tracking: -0.36px;
+      letter-spacing: -0.36px;
+      color: var(--color-primary, #3a86ff);
+      @media (width >= 768px) {
+        font-size: 40px;
+      }
+      @media (width >= 768px) {
+        --tw-tracking: -0.8px;
+        letter-spacing: -0.8px;
+      }
+    }
+    p {
+      font-size: var(--text-base, 1rem);
+      line-height: var(--tw-leading, var(--text-base--line-height, calc(1.5 / 1)));
+      --tw-leading: 140%;
+      line-height: 140%;
+      color: var(--color-gray, #999);
+    }
+  }
+}
+*, ::before, ::after, ::backdrop {
+  --tw-leading: initial;
+  --tw-font-weight: initial;
+  --tw-tracking: initial;
+}
+
+
+/*# sourceMappingURL=frontend.css.map*/

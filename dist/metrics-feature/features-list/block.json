@@ -1,0 +1,19 @@
+{
+  "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+  "acf": {
+    "renderTemplate": "render.php",
+    "blockVersion": 3
+  },
+  "apiVersion": 3,
+  "category": "sections",
+  "parent": [
+    "baseline/metrics-feature-wrapper"
+  ],
+  "icon": "star-empty",
+  "name": "baseline/metrics-feature-list",
+  "supports": {
+    "align": false
+  },
+  "title": "Features List",
+  "version": "0.1.0"
+}

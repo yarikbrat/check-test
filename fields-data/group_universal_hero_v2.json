@@ -1,0 +1,237 @@
+{
+  "key": "group_universal_hero_v2",
+  "title": "Block: Universal Hero v2",
+  "fields": [
+    {
+      "key": "field_universal_hero_v2_tab_content",
+      "label": "Content",
+      "type": "tab",
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_universal_hero_v2_eyebrow",
+      "label": "Eyebrow",
+      "name": "eyebrow",
+      "type": "text",
+      "default_value": "The New Agentic Application Security"
+    },
+    {
+      "key": "field_universal_hero_v2_title",
+      "label": "Title",
+      "name": "title",
+      "type": "text",
+      "instructions": "Use *word* for gradient accent.",
+      "default_value": "Application security, *reimagined* for the AI era."
+    },
+    {
+      "key": "field_universal_hero_v2_subtitle",
+      "label": "Subtitle",
+      "name": "subtitle",
+      "type": "textarea",
+      "rows": 3,
+      "default_value": "Checkmarx One unifies SAST, SCA, API Security, AI-generated code protection, and runtime testing."
+    },
+    {
+      "key": "field_universal_hero_v2_buttons",
+      "label": "Buttons",
+      "name": "buttons",
+      "type": "repeater",
+      "layout": "table",
+      "button_label": "Add Button",
+      "sub_fields": [
+        {
+          "key": "field_universal_hero_v2_button_text",
+          "label": "Text",
+          "name": "text",
+          "type": "text"
+        },
+        {
+          "key": "field_universal_hero_v2_button_link",
+          "label": "Link",
+          "name": "link",
+          "type": "text"
+        },
+        {
+          "key": "field_universal_hero_v2_button_style",
+          "label": "Style",
+          "name": "style",
+          "type": "select",
+          "choices": {
+            "primary": "Primary",
+            "outline": "Outline"
+          },
+          "default_value": "primary"
+        },
+        {
+          "key": "field_universal_hero_v2_button_show_arrow",
+          "label": "Show Arrow",
+          "name": "show_arrow",
+          "type": "true_false",
+          "default_value": 0,
+          "ui": 1
+        }
+      ]
+    },
+    {
+      "key": "field_universal_hero_v2_tab_right_content",
+      "label": "Right Content / Stats",
+      "type": "tab",
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_universal_hero_v2_right_content_type",
+      "label": "Right Content Type",
+      "name": "right_content_type",
+      "type": "select",
+      "choices": {
+        "none": "None",
+        "image": "Image",
+        "form": "Form"
+      },
+      "default_value": "none"
+    },
+    {
+      "key": "field_universal_hero_v2_image",
+      "label": "Image",
+      "name": "image",
+      "type": "image",
+      "return_format": "array",
+      "conditional_logic": [
+        [
+          {
+            "field": "field_universal_hero_v2_right_content_type",
+            "operator": "==",
+            "value": "image"
+          }
+        ]
+      ]
+    },
+    {
+      "key": "field_universal_hero_v2_form_shortcode",
+      "label": "Form Shortcode",
+      "name": "form_shortcode",
+      "type": "text",
+      "conditional_logic": [
+        [
+          {
+            "field": "field_universal_hero_v2_right_content_type",
+            "operator": "==",
+            "value": "form"
+          }
+        ]
+      ]
+    },
+    {
+      "key": "field_universal_hero_v2_stats_position",
+      "label": "Stats Position",
+      "name": "stats_position",
+      "type": "select",
+      "choices": {
+        "right": "Right Column",
+        "below": "Below Buttons"
+      },
+      "default_value": "below"
+    },
+    {
+      "key": "field_universal_hero_v2_stats",
+      "label": "Stats Items",
+      "name": "stats",
+      "type": "repeater",
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_universal_hero_v2_stat_prefix",
+          "label": "Prefix",
+          "name": "prefix",
+          "type": "text",
+          "wrapper": { "width": "25" }
+        },
+        {
+          "key": "field_universal_hero_v2_stat_number",
+          "label": "Number",
+          "name": "number",
+          "type": "text",
+          "wrapper": { "width": "25" }
+        },
+        {
+          "key": "field_universal_hero_v2_stat_suffix",
+          "label": "Suffix",
+          "name": "suffix",
+          "type": "text",
+          "wrapper": { "width": "25" }
+        },
+        {
+          "key": "field_universal_hero_v2_stat_label",
+          "label": "Label",
+          "name": "label",
+          "type": "text",
+          "wrapper": { "width": "25" }
+        }
+      ]
+    },
+    {
+      "key": "field_universal_hero_v2_tab_settings",
+      "label": "Settings",
+      "type": "tab",
+      "placement": "top",
+      "endpoint": 0
+    },
+    {
+      "key": "field_universal_hero_v2_alignment",
+      "label": "Alignment",
+      "name": "alignment",
+      "type": "button_group",
+      "choices": {
+        "left": "Left",
+        "center": "Center"
+      },
+      "default_value": "left"
+    },
+    {
+      "key": "field_universal_hero_v2_theme_color",
+      "label": "Theme Color",
+      "name": "theme_color",
+      "type": "select",
+      "choices": {
+        "violet": "Violet (Default)",
+        "teal": "Teal",
+        "orange": "Orange",
+        "blue": "Blue"
+      },
+      "default_value": "violet"
+    },
+    {
+      "key": "field_universal_hero_v2_show_grid",
+      "label": "Show Background Grid",
+      "name": "show_grid",
+      "type": "true_false",
+      "default_value": 1,
+      "ui": 1
+    },
+    {
+      "key": "field_universal_hero_v2_show_orbs",
+      "label": "Show Decorative Orbs",
+      "name": "show_orbs",
+      "type": "true_false",
+      "default_value": 1,
+      "ui": 1
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "block",
+        "operator": "==",
+        "value": "baseline/universal-hero-v2"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "active": true
+}

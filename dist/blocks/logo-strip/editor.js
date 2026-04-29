@@ -1,1 +1,0 @@
-(()=>{"use strict";const e={slidesPerView:3,spaceBetween:60,breakpoints:{500:{slidesPerView:4},600:{slidesPerView:5}}},i=JSON.parse('{"UU":"baseline/logo-strip"}');acf.addAction("render_block_preview/type="+i.UU,i=>{if(!i||0===i.length)return;const r=i[0].querySelector(".logos-slider");r&&window.Swiper&&new window.Swiper(r,e)})})();

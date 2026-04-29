@@ -1,1 +1,0 @@
-(()=>{"use strict";const e=JSON.parse('{"UU":"baseline/title-picture"}');acf.addAction("render_block_preview/type="+e.UU,e=>{e&&e.length})})();

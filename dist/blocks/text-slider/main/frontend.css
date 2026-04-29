@@ -1,2 +1,0 @@
-.text-slider-wrapper,.text-slider{overflow:hidden}.text-slider__slide{text-align:center;flex-direction:column;align-items:center;height:auto;display:flex}.text-slider .swiper-pagination{margin-top:calc(var(--spacing,.25rem) * 6);justify-content:center;gap:calc(var(--spacing,.25rem) * 2);display:flex;position:relative}
-

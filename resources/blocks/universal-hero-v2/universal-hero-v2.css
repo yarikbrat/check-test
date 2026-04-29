@@ -242,7 +242,13 @@
 }
 .universal-hero-v2.has-side-content .hero-sub { max-width: 520px; }
 .universal-hero-v2.is-align-left .hero-sub { margin-left: 0; }
-.universal-hero-v2.padding-compact .hero-sub { margin-bottom: 36px; color: var(--uh-white-60); }
+
+.universal-hero-v2.padding-compact .hero-sub { 
+  font-size: 17px; 
+  line-height: 1.65;
+  margin-bottom: 36px; 
+  color: var(--uh-white-60); 
+}
 
 /* ── ACTIONS ── */
 .universal-hero-v2 .hero-actions {
@@ -282,6 +288,7 @@
 }
 .universal-hero-v2 .btn-hero:hover {
   box-shadow: 0 12px 40px rgba(107,52,253,0.5) !important;
+  transform: translateY(-2px);
 }
 
 .universal-hero-v2 .btn-hero-primary-bg {
@@ -293,6 +300,7 @@
   border-color: rgba(107,52,253,0.4);
   color: var(--uh-white);
   background: rgba(107,52,253,0.15);
+  transform: none;
 }
 
 .universal-hero-v2 .btn-hero-outline {
@@ -303,6 +311,7 @@
 .universal-hero-v2 .btn-hero-outline:hover {
   border-color: rgba(107,52,253,0.6) !important;
   color: #a88dfe !important;
+  transform: translateY(-2px);
 }
 
 .universal-hero-v2 .btn-small {
@@ -318,11 +327,16 @@
 .universal-hero-v2 .hero-trust-bar {
   display: flex;
   gap: 28px;
-  flex-wrap: nowrap;
-  margin-top: 52px;
+  flex-wrap: wrap;
   justify-content: center;
   animation: uh-fadeInUp 0.7s ease 0.4s both;
 }
+
+/* Remove extra margin when compact padding is active */
+.universal-hero-v2:not(.padding-compact) .hero-trust-bar {
+  margin-top: 52px;
+}
+
 .universal-hero-v2.has-side-content .hero-trust-bar,
 .universal-hero-v2.is-align-left .hero-trust-bar { justify-content: flex-start; }
 
@@ -385,7 +399,11 @@
   align-items: flex-start;
   gap: 16px;
   transition: all 0.2s;
+  box-sizing: border-box;
   margin-bottom: 14px;
+}
+.universal-hero-v2 .comp-card:last-child {
+  margin-bottom: 0;
 }
 .universal-hero-v2 .comp-card:hover {
   background: rgba(107,52,253,0.15);
@@ -406,8 +424,21 @@
 .universal-hero-v2 .comp-icon.theme-orange { background: rgba(242,89,41,0.15); border: 1px solid rgba(242,89,41,0.3); }
 .universal-hero-v2 .comp-icon.theme-magenta{ background: rgba(168,34,191,0.15); border: 1px solid rgba(168,34,191,0.3); }
 
-.universal-hero-v2 .comp-title { font-size: 14px; font-weight: 800; color: var(--uh-white); margin-bottom: 4px; }
-.universal-hero-v2 .comp-desc { font-size: 12px; color: var(--uh-white-60); line-height: 1.45; }
+.universal-hero-v2 .comp-body {
+  flex: 1;
+}
+.universal-hero-v2 .comp-title { 
+  font-size: 14px; 
+  font-weight: 800; 
+  color: var(--uh-white); 
+  margin-bottom: 4px; 
+  line-height: 1.2;
+}
+.universal-hero-v2 .comp-desc { 
+  font-size: 12px; 
+  color: var(--uh-white-60); 
+  line-height: 1.45; 
+}
 
 @keyframes uh-fadeInUp {
   from { opacity: 0; transform: translateY(24px); }

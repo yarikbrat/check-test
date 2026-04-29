@@ -18,12 +18,14 @@ $title = preg_replace('/\*(.*?)\*/', '<span class="accent">$1</span>', $title);
 // Prepare data for template
 $data = [
 	'eyebrow'            => $fields['eyebrow'] ?? '',
+	'eyebrow_dot_color'  => $fields['eyebrow_dot_color'] ?? 'default',
 	'title'              => $title,
 	'title_size'         => $fields['title_size'] ?? 'default',
 	'subtitle'           => $fields['subtitle'] ?? '',
 	'buttons'            => $fields['buttons'] ?? [],
 	'trust_items'        => $fields['trust_items'] ?? [],
 	'theme_color'        => $fields['theme_color'] ?? 'violet',
+	'padding_size'       => $fields['padding_size'] ?? 'default',
 	'show_grid'          => $fields['show_grid'] ?? true,
 	'show_orbs'          => $fields['show_orbs'] ?? true,
 	'alignment'          => $fields['alignment'] ?? 'left',

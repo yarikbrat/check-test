@@ -17,6 +17,20 @@
       "default_value": "The New Agentic Application Security"
     },
     {
+      "key": "field_universal_hero_v2_eyebrow_dot_color",
+      "label": "Eyebrow Dot Color",
+      "name": "eyebrow_dot_color",
+      "type": "select",
+      "choices": {
+        "default": "Default (Violet)",
+        "orange": "Orange",
+        "teal": "Teal",
+        "magenta": "Magenta",
+        "blue": "Blue"
+      },
+      "default_value": "default"
+    },
+    {
       "key": "field_universal_hero_v2_title",
       "label": "Title",
       "name": "title",
@@ -302,6 +316,18 @@
         "blue": "Blue"
       },
       "default_value": "violet"
+    },
+    {
+      "key": "field_universal_hero_v2_padding_size",
+      "label": "Section Padding",
+      "name": "padding_size",
+      "type": "select",
+      "choices": {
+        "default": "Default (Large)",
+        "compact": "Compact (Industry)",
+        "minimal": "Minimal"
+      },
+      "default_value": "default"
     },
     {
       "key": "field_universal_hero_v2_show_grid",

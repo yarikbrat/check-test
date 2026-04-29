@@ -7,6 +7,7 @@ $wrapper_classes = [ 'hero', 'universal-hero-v2' ];
 $wrapper_classes[] = 'is-align-' . $data['alignment'];
 $wrapper_classes[] = 'is-theme-' . $data['theme_color'];
 $wrapper_classes[] = 'title-size-' . $data['title_size'];
+$wrapper_classes[] = 'padding-' . $data['padding_size'];
 
 $has_right_content = $data['right_content_type'] !== 'none' || ($data['stats_position'] === 'right' && !empty($data['stats']));
 
@@ -30,7 +31,7 @@ $arrow_svg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke
 		<div class="uh-content-col">
 			<?php if ( ! empty( $data['eyebrow'] ) ) : ?>
 				<div class="hero-eyebrow" role="banner">
-					<span class="eyebrow-dot" aria-hidden="true"></span>
+					<span class="eyebrow-dot dot-color-<?php echo esc_attr($data['eyebrow_dot_color']); ?>" aria-hidden="true"></span>
 					<?php echo esc_html( $data['eyebrow'] ); ?>
 				</div>
 			<?php endif; ?>
